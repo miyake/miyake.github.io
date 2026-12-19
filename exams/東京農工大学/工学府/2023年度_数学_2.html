@@ -82,8 +82,16 @@
   <hr>
 
   <p>
+  $0\le y\le 1-x^2$
+  より
+  $-1\le x\le 1$
+  であることを考慮して、求める体積は次のように計算できる：
+
   \begin{align}
   \int_{-1}^1 dx \int_0^{1-x^2} dy \int_{x^2y+y^2}^y dz
+  &= \int_{-1}^1 dx \int_0^{1-x^2} dy
+  \left( y - \left( x^2 y + y^2 \right) \right)
+  \\
   &= \int_{-1}^1 dx \int_0^{1-x^2} dy
   \left( -y^2 + \left( 1-x^2 \right) y \right)
   \\
