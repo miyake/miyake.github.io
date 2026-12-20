@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JPYT21F66Y"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6792495598564208"
+     crossorigin="anonymous"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-JPYT21F66Y');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="../../../stylesheets/base.css">
+    <title>
+      東京大学 大学院 理学系研究科 化学専攻
+      2026年度 数理科学 (1)
+      | 院試 過去問の解答
+      | miyake.github.io
+    </title>
+    <script type="text/javascript" async
+      src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.7/MathJax.js?config=TeX-MML-AM_CHTML">
+      </script>
+      <script type="text/x-mathjax-config">
+        MathJax.Hub.Config({
+          tex2jax: {
+            inlineMath: [ ['$','$'], ["\\(","\\)"] ],
+            displayMath: [ ['$$','$$'], ["\\[","\\]"] ]
+          }
+        });
+      </script>
+    </head>
+
+<body>
+
+  <nav id="breadcrumbs">
+  <a href="../../../">miyake.github.io</a> &gt;
+  <a href="../../index.html">大学院入試 過去問題の解答</a> &gt;
+  <a href="../../../院試_過去問_解答/東京大学/index.html">東京大学</a> &gt;
+  <a href="./index.html">理学系研究科 化学専攻</a> &gt;
+  2026年度 数理科学 (1)
+  </nav>
+  <hr>
+
+  <h1>
+    東京大学 大学院
+    <br>
+    理学系研究科 化学専攻
+    <br>
+    2026年度 数理科学 (1)
+  </h1>
+
+  <hr>
+  <ul>
+    <li>
+    <a href="https://www.chem.s.u-tokyo.ac.jp/chem_graduate/kakomon.html">
+      問題はこちらから入手してください。
+    </a>
+    </li>
+    <li>
+    以下の解答はドラフト版です。
+    </li>
+    <li>
+    環境によっては、数式の表示に時間がかかる場合があります。
+    </li>
+  </ul>
+
+  <hr>
+<!-- 横長タイプ -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-6792495598564208"
+     data-ad-slot="4005025709"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+  <hr>
+  <p>
+  光路長の差は、
+  $(0,-d)$ にあるスリットを通る場合から
+  $(0,d)$ にあるスリットを通る場合を引いたものとする。
+  </p>
+
+  <hr>
+  <h2>(a)</h2>
+
+  <p>
+  光路長の差は
+  \begin{align}
+  &\sqrt{L_2^2 + (y+d)^2} - \sqrt{L_2^2 + (y-d)^2}
+  \\
+  &= L_2 \sqrt{1 + \left( \frac{y+d}{L_2} \right)^2 }
+  - L_2 \sqrt{1 + \left( \frac{y-d}{L_2} \right)^2 }
+  \\
+  &\cong
+  L_2 \left\{ 1 + \frac{1}{2} \left( \frac{y+d}{L_2} \right)^2 \right\}
+  - L_2 \left\{ 1 + \frac{1}{2} \left( \frac{y-d}{L_2} \right)^2 \right\}
+  &\left( \because L_2 \gg d, y \right)
+  \\
+  &= \frac{2dy}{L_2}
+  \end{align}
+  であるから、光が強めあう条件は
+  \begin{align}
+  &\frac{2dy}{L_2} = n \lambda
+  & \left( n \text{ は整数 } \right)
+  \end{align}
+  である。
+  </p>
+
+  <hr>
+  <h2>(b)</h2>
+
+  <p>
+  $(0, \pm d)$ にあるスリットを通る場合の光路長を $R_\pm$ とすると、
+  \begin{align}
+  E_\pm(y)
+  &= E_0 \exp \left[ - \mathrm{i} (\omega t - k R_\pm) \right]
+  \end{align}
+  である（複合同順）。
+  よって、
+  \begin{align}
+  I(y)
+  &= \left| E_+(y) + E_-(y) \right|^2
+  \\
+  &= E_0^2 \left|
+  \exp \left( \mathrm{i} k R_+ \right)
+  + \exp \left( \mathrm{i} k R_- \right)
+  \right|^2
+  \\
+  &= E_0^2 \left\{
+  2
+  + \exp \left( - \mathrm{i} k \Delta R \right)
+  + \exp \left( \mathrm{i} k \Delta R \right)
+  \right\}
+  &\left( \Delta R := R_- - R_+ \right)
+  \\
+  &= 2 E_0^2 \left\{
+  1 + \cos \left( k \Delta R \right)
+  \right\}
+  \\
+  &= 4 E_0^2 \cos^2 \frac{k \Delta R}{2}
+  \\
+  &\cong 4 E_0^2 \cos^2 \frac{kdy}{L_2}
+  &\left( \because \text{ (a) } \right)
+  \\
+  &= 4 E_0^2 \cos^2 \frac{2 \pi dy}{\lambda L_2}
+  &\left( \because k = \frac{2\pi}{\lambda} \right)
+  \end{align}
+  と表せる。
+  </p>
+
+  <hr>
+  <h2>(c)</h2>
+
+  <p>
+  光源点 S からスリットまでの光路長の差は
+  \begin{align}
+  &\sqrt{L_1^2 + (s+d)^2} - \sqrt{L_1^2 + (s-d)^2}
+  \\
+  &= L_1 \sqrt{1 + \left( \frac{s+d}{L_1} \right)^2 }
+  - L_1 \sqrt{1 + \left( \frac{s-d}{L_1} \right)^2 }
+  \\
+  &\cong
+  L_1 \left\{ 1 + \frac{1}{2} \left( \frac{s+d}{L_2} \right)^2 \right\}
+  - L_1 \left\{ 1 + \frac{1}{2} \left( \frac{s-d}{L_2} \right)^2 \right\}
+  &\left( \because L_1 \gg d, s \right)
+  \\
+  &= \frac{2ds}{L_1}
+  \end{align}
+  であるから、(a) も考慮して、S から P までの光路長の差は
+  \begin{align}
+  \frac{2ds}{L_1} + \frac{2dy}{L_2}
+  \end{align}
+  である。
+  よって、(b) と同様にして、今の場合の P で観測される光の強度は
+  \begin{align}
+  I_s (y)
+  &\cong 4 E_0^2 \cos^2
+  \left[ \frac{2 \pi d}{\lambda} \left( \frac{s}{L_1} + \frac{y}{L_2} \right) \right]
+  \end{align}
+  である。
+  </p>
+
+  <p>
+  強度が極大になる位置（y 座標）を
+  $y_n(s), \ n = 0, \pm 1, \pm 2, \cdots $ とすると
+  \begin{align}
+  \frac{2 \pi d}{\lambda}
+  \left( \frac{s}{L_1} + \frac{y_n(s)}{L_2} \right)
+  &= \pi n
+  \\
+  \therefore \ \ y_n(s)
+  &= \frac{\lambda L_2}{2d} n - \frac{L_2}{L_1} s
+  \end{align}
+  である。
+  よって、干渉縞の周期は
+  \begin{align}
+  y_{n+1}(s) - y_n(s)
+  = \frac{\lambda L_2}{2d}
+  \end{align}
+  であり（ $s, n$ によらない）、干渉縞のずれの大きさは
+  \begin{align}
+  \left| y_n(s) - y_n(0) \right|
+  &= \frac{L_2}{L_1} \left| s \right|
+  \end{align}
+  であり、求める条件は
+  \begin{align}
+  \frac{L_2}{L_1} \left| s \right|
+  &\leq \frac{1}{4} \cdot \frac{\lambda L_2}{2d}
+  \\
+  \therefore \ \ \left| s \right|
+  &\leq \frac{\lambda L_1}{8d}
+  \end{align}
+  である。
+  </p>
+
+  <hr>
+<!-- 横長タイプ -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-6792495598564208"
+     data-ad-slot="4005025709"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+  <hr>
+  <nav id="footer_breadcrumbs">
+  <a href="../../../">miyake.github.io</a> &gt;
+  <a href="../../index.html">大学院入試 過去問題の解答</a> &gt;
+  <a href="../../../院試_過去問_解答/東京大学/index.html">東京大学</a> &gt;
+  <a href="./index.html">理学系研究科 化学専攻</a> &gt;
+  2026年度 数理科学 (1)
+  </nav>
+
+</body>
+</html>
+
