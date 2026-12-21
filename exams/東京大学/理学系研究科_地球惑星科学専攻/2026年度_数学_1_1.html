@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JPYT21F66Y"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6792495598564208"
+     crossorigin="anonymous"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-JPYT21F66Y');
+</script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="../../../stylesheets/base.css">
+    <title>
+      東京大学 大学院 理学系研究科 地球惑星科学専攻
+      2026年度 数学 I (1)
+      | 院試 過去問の解答
+      | miyake.github.io
+    </title>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-chtml.js"></script>
+    </head>
+
+<body>
+
+  <nav id="breadcrumbs">
+  <a href="../../../">miyake.github.io</a> &gt;
+  <a href="../../index.html">大学院入試 過去問題の解答</a> &gt;
+  <a href="../../../院試_過去問_解答/東京大学/index.html">東京大学</a> &gt;
+  <a href="./index.html">理学系研究科 地球惑星科学専攻</a> &gt;
+  2026年度 数学 I (1)
+  </nav>
+  <hr>
+
+  <h1>
+    東京大学 大学院
+    <br>
+    理学系研究科 地球惑星科学専攻
+    <br>
+    2026年度 数学 I (1)
+  </h1>
+
+  <hr>
+  <ul>
+    <li>
+    <a href="https://www.chem.s.u-tokyo.ac.jp/chem_graduate/kakomon.html">
+      問題はこちらから入手してください。
+    </a>
+    </li>
+    <li>
+    以下の解答はドラフト版です。
+    </li>
+    <li>
+    環境によっては、数式の表示に時間がかかる場合があります。
+    </li>
+  </ul>
+
+
+  <hr>
+<!-- 横長タイプ -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-6792495598564208"
+     data-ad-slot="4005025709"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+<hr>
+
+<h3>1. 変数変換</h3>
+<p>
+\( x \neq 0 \) のもとで \( y = xu \) とおくと、積の微分公式より
+\[
+\frac{\mathrm{d}y}{\mathrm{d}x} = u + x \, \frac{\mathrm{d}u}{\mathrm{d}x}
+\]
+であり、これらを与えられた微分方程式に代入すると
+\[
+x^{2} - 3x^{2}u^{2} + 4x^{2}u \left( u + x \, \frac{\mathrm{d}u}{\mathrm{d}x} \right) = 0
+\]
+となる。
+両辺を \( x^{2} \, (\neq 0) \) で割って整理すると
+\[
+1 + u^{2} + 4xu \, \frac{\mathrm{d}u}{\mathrm{d}x} = 0
+\]
+を得る。
+</p>
+
+<h3>2. 変数分離と積分</h3>
+<p>
+\( 1 + u^{2} \gt 0 \) であるから、次のように変数分離できる：
+\[
+\frac{4u}{1 + u^{2}} \, \mathrm{d}u = - \frac{\mathrm{d}x}{x}
+.
+\]
+両辺を積分すると
+\[
+\int \frac{4u}{1 + u^{2}} \, \mathrm{d}u = - \int \frac{\mathrm{d}x}{x}
+\]
+\[
+2 \log_{e} \left( 1 + u^{2} \right) = - \log_{e} |x| + C_{1}
+\]
+となる（\( C_{1} \) は積分定数）。
+したがって
+\[
+\left( 1 + u^{2} \right)^{2} |x| = e^{C_{1}}
+\]
+である。
+ここで \( C = \pm e^{C_{1}} \) とおくと、\( C \) は \( 0 \) でない任意定数であり
+\[
+\left( 1 + u^{2} \right)^{2} x = C
+\]
+と書ける。
+</p>
+
+<h3>3. 変数を元に戻す</h3>
+<p>
+\( u = y/x \) を代入すると
+\[
+\left( 1 + \frac{y^{2}}{x^{2}} \right)^{2} x = C
+\]
+\[
+\frac{\left( x^{2} + y^{2} \right)^{2}}{x^{3}} = C
+\]
+となる。
+よって、求める一般解は次のとおりである。
+\[
+\left( x^{2} + y^{2} \right)^{2} - Cx^{3} = 0
+\qquad (C \text{ は } 0 \text{ でない任意定数})
+\]
+</p>
+
+  <hr>
+<!-- 横長タイプ -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-6792495598564208"
+     data-ad-slot="4005025709"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+
+  <hr>
+  <nav id="footer_breadcrumbs">
+  <a href="../../../">miyake.github.io</a> &gt;
+  <a href="../../index.html">大学院入試 過去問題の解答</a> &gt;
+  <a href="../../../院試_過去問_解答/東京大学/index.html">東京大学</a> &gt;
+  <a href="./index.html">理学系研究科 地球惑星科学専攻</a> &gt;
+  2026年度 数学 I (1)
+  </nav>
+
+</body>
+</html>
+
